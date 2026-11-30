@@ -19,8 +19,8 @@
 
 ---
 
-<h3>Stats</h3>
 <div align="center">
+  <h3>Stats</h3>
   <img src="https://github-stats-extended.vercel.app/api?username=DeemAQ&show_icons=true&theme=matrix&hide_border=true&title_color=00FF00&icon_color=00FF00&text_color=00FF00&bg_color=0D1117" alt="GitHub Stats" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DeemAQ&layout=compact&theme=matrix&hide_border=true&title_color=00FF00&text_color=00FF00&bg_color=0D1117" alt="Top Languages" height="165" />
 </div>
