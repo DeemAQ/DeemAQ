@@ -45,4 +45,10 @@ ______________
          width="150" height="150">
 <img alt="badge1" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_ides_tools-0c73b7c5f9dea33c3fd30f1cc91521b372f1f1037a3b500148418486caaaefd0.png"
          width="150" height="150">
+
+</a>
+
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="4401efc4-75d1-4011-9501-4debb7264749" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="f36a2f00-78b3-4f5e-b6a7-4902e33a6847" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
          
