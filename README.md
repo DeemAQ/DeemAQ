@@ -41,9 +41,9 @@ ______________
   <img alt="Kodeco Android Architecture" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_architecture-e74597a3f43bbab303047367b8c186e5f9e134eb2511508e415d46e7ff77ec17.png" height="110">&nbsp;&nbsp;
   <img alt="Kodeco Android IDEs and Tools" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_ides_tools-0c73b7c5f9dea33c3fd30f1cc91521b372f1f1037a3b500148418486caaaefd0.png" height="110">&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/4401efc4-75d1-4011-9501-4debb7264749/public_url">
-    <img alt="Credly Badge 1" src="PASTE_FIRST_CREDLY_IMAGE_URL" height="110">
+    <img alt="Credly Badge 1" src="https://images.credly.com/size/220x220/images/ed189b81-3044-4d4c-ab0b-67ab3863c656/SN_20Building_20AI_20Agents_20with_20RAG_20and_20LangChain.png" height="110">
   </a>&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/f36a2f00-78b3-4f5e-b6a7-4902e33a6847/public_url">
-    <img alt="Credly Badge 2" src="PASTE_SECOND_CREDLY_IMAGE_URL" height="110">
+    <img alt="Credly Badge 2" src="https://images.credly.com/size/220x220/images/79e718df-c014-48a5-9f6a-666fb4751a1d/IBM_20Contributor_202025.png" height="110">
   </a>
 </div>
