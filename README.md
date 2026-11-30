@@ -28,7 +28,7 @@
 ---
 
 <div align="center">
-  <h3>Badges I've earned:</h3>
+  <h3>Badges</h3>
 
   <a href="https://www.cloudskillsboost.google/public_profiles/574b8101-7730-486a-b7e2-aff0a92882bb/badges/2600196">
     <img alt="Google Cloud Badge 1" src="https://cdn.qwiklabs.com/i88dJUJVWT%2Blo8GTDfEOqhJF9XXF2YvZOI1pY%2FbzSaY%3D" height="110">
