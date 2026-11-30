@@ -18,37 +18,27 @@ You can find me on [![LinkedIn](https://img.shields.io/badge/%20-LinkedIn%20-blu
 
 ______________
 ### Badges I've earned:
+
 <a href="https://www.cloudskillsboost.google/public_profiles/574b8101-7730-486a-b7e2-aff0a92882bb/badges/2600196">
-         <img alt="badge1" src="https://cdn.qwiklabs.com/i88dJUJVWT%2Blo8GTDfEOqhJF9XXF2YvZOI1pY%2FbzSaY%3D"
-         width="150" height="100">
+  <img alt="Google Cloud Badge 1" src="https://cdn.qwiklabs.com/i88dJUJVWT%2Blo8GTDfEOqhJF9XXF2YvZOI1pY%2FbzSaY%3D" width="150" height="100">
 </a>
-
 <a href="https://www.cloudskillsboost.google/public_profiles/574b8101-7730-486a-b7e2-aff0a92882bb/badges/2609747">
-         <img alt="badge1" src="https://cdn.qwiklabs.com/E0JKzdW%2BMe9R7IG0d1z1jdKa%2B8F5U5UYdKIVpVVa3EA%3D"
-         width="150" height="100">
+  <img alt="Google Cloud Badge 2" src="https://cdn.qwiklabs.com/E0JKzdW%2BMe9R7IG0d1z1jdKa%2B8F5U5UYdKIVpVVa3EA%3D" width="150" height="100">
 </a>
-
 <a href="https://www.cloudskillsboost.google/public_profiles/574b8101-7730-486a-b7e2-aff0a92882bb/badges/2647201">
-         <img alt="badge1" src="https://cdn.qwiklabs.com/fUkNC8Ujw5C3fdqhXntXppEGL%2BupKOgvE42GWf4Oo68%3D"
-         width="150" height="100">
+  <img alt="Google Cloud Badge 3" src="https://cdn.qwiklabs.com/fUkNC8Ujw5C3fdqhXntXppEGL%2BupKOgvE42GWf4Oo68%3D" width="150" height="100">
 </a>
-
 <a href="https://www.cloudskillsboost.google/public_profiles/574b8101-7730-486a-b7e2-aff0a92882bb/badges/2648357">
-         <img alt="badge1" src="https://cdn.qwiklabs.com/%2BfUNwBxkIaRRdkzbDGS6GW%2BBbMbyXO6F%2BJg%2B3QrSXeA%3D"
-         width="150" height="100">
+  <img alt="Google Cloud Badge 4" src="https://cdn.qwiklabs.com/%2BfUNwBxkIaRRdkzbDGS6GW%2BBbMbyXO6F%2BJg%2B3QrSXeA%3D" width="150" height="100">
 </a>
 
+<img alt="Kodeco Android Beginners" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_beginners-748064c63d1a8c02f811e9d745b12b77ea716e388d4b6aab1291e2e87ec4a76b.png" width="150" height="150">
+<img alt="Kodeco Android Architecture" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_architecture-e74597a3f43bbab303047367b8c186e5f9e134eb2511508e415d46e7ff77ec17.png" width="150" height="150">
+<img alt="Kodeco Android IDEs and Tools" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_ides_tools-0c73b7c5f9dea33c3fd30f1cc91521b372f1f1037a3b500148418486caaaefd0.png" width="150" height="150">
 
-<img alt="badge1" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_beginners-748064c63d1a8c02f811e9d745b12b77ea716e388d4b6aab1291e2e87ec4a76b.png"
-         width="150" height="150">
-<img alt="badge1" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_architecture-e74597a3f43bbab303047367b8c186e5f9e134eb2511508e415d46e7ff77ec17.png"
-         width="150" height="150">
-<img alt="badge1" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_ides_tools-0c73b7c5f9dea33c3fd30f1cc91521b372f1f1037a3b500148418486caaaefd0.png"
-         width="150" height="150">
-
+<a href="https://www.credly.com/badges/4401efc4-75d1-4011-9501-4debb7264749/public_url">
+  <img alt="Credly Badge 1" src="https://images.credly.com/size/340x340/badges/4401efc4-75d1-4011-9501-4debb7264749/blob" width="150" height="150">
 </a>
-
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="4401efc4-75d1-4011-9501-4debb7264749" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="f36a2f00-78b3-4f5e-b6a7-4902e33a6847" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-         
+<a href="https://www.credly.com/badges/f36a2f00-78b3-4f5e-b6a7-4902e33a6847/public_url">
+  <img alt="Credly Badge 2" src="https://images.credly.com/size/340x340/badges/f36a2f00-78b3-4f5e-b6a7-4902e33a6847/blob" width="150" height="150">
+</a>
