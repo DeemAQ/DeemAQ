@@ -1,5 +1,5 @@
 <div align="center">
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&width=435&lines=Hello+World!+%F0%9F%91%8B"/> </p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Hello+World!+%F0%9F%91%8B" alt="Typing SVG" />
 </div>
 
 ---
@@ -40,10 +40,4 @@ ______________
   <img alt="Kodeco Android Beginners" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_beginners-748064c63d1a8c02f811e9d745b12b77ea716e388d4b6aab1291e2e87ec4a76b.png" height="110">&nbsp;&nbsp;
   <img alt="Kodeco Android Architecture" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_architecture-e74597a3f43bbab303047367b8c186e5f9e134eb2511508e415d46e7ff77ec17.png" height="110">&nbsp;&nbsp;
   <img alt="Kodeco Android IDEs and Tools" src="https://assets.carolus.kodeco.com/assets/badges/lp_android_ides_tools-0c73b7c5f9dea33c3fd30f1cc91521b372f1f1037a3b500148418486caaaefd0.png" height="110">&nbsp;&nbsp;
-<a href="https://www.credly.com/badges/4401efc4-75d1-4011-9501-4debb7264749/public_url">
-  <img alt="Credly Badge 1" src="https://images.credly.com/images/ed189b81-3044-4d4c-ab0b-67ab3863c656/SN_20Building_20AI_20Agents_20with_20RAG_20and_20LangChain.png" height="110">
-</a>
-  <a href="https://www.credly.com/badges/f36a2f00-78b3-4f5e-b6a7-4902e33a6847/public_url">
-    <img alt="Credly Badge 2" src="https://images.credly.com/size/220x220/images/79e718df-c014-48a5-9f6a-666fb4751a1d/IBM_20Contributor_202025.png" height="110">
-  </a>
 </div>
