@@ -6,15 +6,17 @@
 
 I share personal projects and things I learned along the journey 🎈
 
-You can find me on [![LinkedIn](https://img.shields.io/badge/%20-LinkedIn%20-blue)](https://www.linkedin.com/in/deem-alqudaimi/)
+You can find me on [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deem-alqudaimi/)
 
 
 **Languages:**
-* Python 🐍
-* Kotlin 📱
-* Swift 📱
-* TypeScript 🕸️
-* Java ☕
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</div>
 
 ______________
 <div align="center">
