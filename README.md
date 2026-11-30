@@ -1,11 +1,5 @@
-# <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&width=435&lines=Hello+World!+%F0%9F%91%8B"/> </p>
 <div align="center">
-
-<!-- Profile Badges -->
-![Profile Views](https://komarev.com/ghpvc/?username=DeemAQ&style=for-the-badge&color=0d1117&labelColor=161b22&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/DeemAQ?style=for-the-badge&color=0d1117&labelColor=161b22&label=Followers&logo=github)
-![Stars](https://img.shields.io/github/stars/DeemAQ?style=for-the-badge&color=0d1117&labelColor=161b22&label=Total+Stars&logo=github)
-
+# <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&width=435&lines=Hello+World!+%F0%9F%91%8B"/> </p>
 </div>
 
 ---
